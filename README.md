@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Automatic Door Simulator
 
 A browser-based 3D sliding-door simulator built with HTML, CSS, JavaScript and Three.js. It uses three virtual sensor readings in a live 3×1 matrix.
@@ -43,3 +44,6 @@ The live matrix, comparisons, minimum value and final decision update when the p
 - `js/main.js` — interface and application startup
 
 This is a teaching simulator. Sensor values are virtual and it is not a safety-certified door system.
+=======
+# smart-automatic-door-simulator
+>>>>>>> 5d89eb3a7d11fb2c7505c3cc1add92434747514a

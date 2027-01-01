@@ -25,9 +25,10 @@ A browser-based **3D Automatic Sliding Door Simulator** built with HTML, CSS, Ja
 The system represents three sensor readings using a 3×1 column matrix:
 
 ```text
-S = | S1 |
-    | S2 |
+    | S1 |
+S = | S2 |
     | S3 |
+```
 
 **Detection Process:**
 

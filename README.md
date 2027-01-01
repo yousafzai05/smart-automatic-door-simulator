@@ -1,49 +1,89 @@
-<<<<<<< HEAD
 # Smart Automatic Door Simulator
 
-A browser-based 3D sliding-door simulator built with HTML, CSS, JavaScript and Three.js. It uses three virtual sensor readings in a live 3×1 matrix.
+A browser-based **3D Automatic Sliding Door Simulator** built with HTML, CSS, JavaScript, and Three.js. This project demonstrates the practical application of Linear Algebra through three virtual sensors, a live 3×1 matrix, and an automated door control system.
 
-## Run
-1. Extract the ZIP and open the folder in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html` and select **Open with Live Server**.
-4. Keep an internet connection active for the Three.js CDN modules.
+## Live Demo
 
-Alternative: run `python -m http.server 5500` in this folder and open `http://localhost:5500`.
+**[View Smart Automatic Door Simulator](https://yousafzai05.github.io/smart-automatic-door-simulator/)**
 
-## Controls
-- Move the distance slider or use **Approach door / Move away**.
-- Set the closing delay.
-- Use manual open/close controls.
-- Activate emergency mode to hold the door open.
-- Drag the 3D scene to rotate; scroll to zoom.
-- Reset to restore the starting values.
+## Features
 
-## Matrix method
-The three sensor distances are stored as a 3×1 matrix:
+- Interactive 3D sliding-door simulation.
+- Three virtual distance sensors.
+- Real-time 3×1 sensor matrix.
+- Automatic door opening and closing.
+- Live distance measurements and comparisons.
+- Minimum sensor distance calculation.
+- Adjustable door closing delay.
+- Manual open and close controls.
+- Emergency mode to keep the door open.
+- 3D scene rotation and zoom.
+- Reset functionality.
 
-`S = [[S1], [S2], [S3]]`
+## Linear Algebra Implementation
 
-The application then:
-1. Reads the three sensor distances in metres.
-2. Compares each reading with the 2.00 m detection threshold.
-3. Finds the smallest reading: `minimum = min(S1, S2, S3)`.
-4. Detects a person when `minimum <= 2.00`.
-5. Sends the detection result to the door controller.
+The system represents three sensor readings using a 3×1 column matrix:
 
-The live matrix, comparisons, minimum value and final decision update when the person moves.
+\[
+S = \begin{bmatrix}
+S_1 \\
+S_2 \\
+S_3
+\end{bmatrix}
+\]
 
-## Main files
-- `index.html` — page structure
-- `css/style.css` — dashboard styling
-- `js/scene.js` — Three.js scene and camera
-- `js/door.js` — sliding door animation
-- `js/sensors.js` — virtual sensor readings
-- `js/controller.js` — door state logic
-- `js/linear-algebra.js` — matrix and live calculation
-- `js/main.js` — interface and application startup
+**Detection Process:**
 
-This is a teaching simulator. Sensor values are virtual and it is not a safety-certified door system.
-=======
-# smart-automatic-door-simulator
->>>>>>> 5d89eb3a7d11fb2c7505c3cc1add92434747514a
+1. Read distance values from three virtual sensors.
+2. Compare each distance with the 2.00 m detection threshold.
+3. Find the minimum sensor distance:
+
+   `minimum = min(S1, S2, S3)`
+
+4. Detect a person if `minimum <= 2.00`.
+5. Send the detection result to the door controller.
+
+The matrix values, minimum distance, comparisons, and door decisions update dynamically as the person moves.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
+- Linear Algebra
+
+## Project Structure
+
+```text
+smart-automatic-door-simulator/
+│
+├── index.html
+├── css/
+│   └── style.css
+│
+└── js/
+    ├── scene.js
+    ├── door.js
+    ├── sensors.js
+    ├── controller.js
+    ├── linear-algebra.js
+    └── main.js
+```
+
+## How to Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Install the Live Server extension.
+4. Right-click `index.html`.
+5. Select **Open with Live Server**.
+6. Keep an internet connection active for Three.js CDN modules.
+
+## Important Note
+
+This is an educational simulation developed to demonstrate Linear Algebra concepts in an automatic door control system. Sensor readings are virtual, and the project is not designed for real-world installation or safety-critical applications.
+
+---
+
+**Developed by:** Marjan Yousafzai & Husna Ali
